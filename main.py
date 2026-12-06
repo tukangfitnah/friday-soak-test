@@ -20,6 +20,8 @@ import os
 import sys
 
 LINE = (
+    # The 48-hour window is the joke's engine: long enough to sound like a
+    # real soak test, short enough that the "volunteers" find out on Monday.
     "It's not a Friday deploy \u2014 it's a 48-hour soak test, and our "
     "users are volunteers who just haven't signed the consent form yet."
 )
